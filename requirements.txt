@@ -1,0 +1,9 @@
+# Use a matched PyTorch / torchaudio pair for your platform.
+torch>=2.0.1,<2.9
+torchaudio>=2.0.2,<2.9
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.6.1
+soundfile==0.12.1
+librosa==0.10.2
+transformers==4.30.2
